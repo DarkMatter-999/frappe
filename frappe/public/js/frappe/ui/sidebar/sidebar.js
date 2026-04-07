@@ -407,6 +407,7 @@ frappe.ui.Sidebar = class Sidebar {
 		}
 
 		this.expand_sidebar();
+		this.prevent_scroll();
 	}
 
 	load_sidebar_state() {
